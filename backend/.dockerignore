@@ -1,0 +1,7 @@
+node_modules
+.env
+stadium.db
+dist
+.git
+.gitignore
+.dockerignore
