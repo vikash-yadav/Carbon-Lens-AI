@@ -1,87 +1,36 @@
-# Smart Stadium Crowd Intelligence & Unified Emergency Command System
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-An enterprise-grade, real-time command-and-control platform designed for cricket stadiums and mega-events to solve crowd congestion, security threat detection, emergency coordination, and dynamic routing workflows.
+## Getting Started
 
-## 🚀 Key Features
+First, run the development server:
 
-1. **Live Digital Twin**: Real-time spatial map visualization of gates, volunteers, active incidents, and evacuations utilizing pure SVG and GPS scaling.
-2. **Dynamic Flow Orchestration**: Simulated fan scans update gate densities. If a gate bottlenecks or is locked, routing directions instantly adapt.
-3. **Emergency SOP Engine**: Automated rule-based routines that trigger gate lockdowns, volunteer dispatches, and emergency alerts.
-4. **Gemini AI Integration**: Uses the Gemini API to analyze stadium operations and draft live incident-response action directives.
-5. **Mobile Companion App Viewport**: Integrated side-by-side simulator demonstrating live dynamic route rerouting, translation (English, Hindi, Tamil), high-contrast accessibility mode, and TTS audio voice alerts.
-6. **Stateless Backend**: Express + Socket.io Server orchestrating events.
-
----
-
-## 🛠️ Technology Stack
-* **Frontend**: React (Vite), Tailwind CSS, Lucide icons, WebSockets (Socket.io-client)
-* **Backend**: Node.js, Express, TypeScript, SQLite3 (seeded local database)
-* **AI/ML**: Google Gemini API Integration (`gemini-1.5-flash`)
-* **Infrastructure**: Docker, Docker Compose
-
----
-
-## 📂 Project Structure
-```
-/stadium-command-system
-├── docker-compose.yml
-├── backend/
-│   ├── src/
-│   │   ├── index.ts          # Main entry (server + telemetry simulator)
-│   │   ├── db/               # SQLite schemas and seeds
-│   │   ├── orchestrator/     # State machine event router
-│   │   ├── ai/               # Gemini AI integration
-│   │   └── routes/           # REST APIs
-│   ├── package.json
-│   └── tsconfig.json
-└── frontend/
-    ├── src/
-    │   ├── components/       # StadiumMap, CommandPanel, IncidentConsole, MobileAppMockup
-    │   ├── context/          # Socket.io connection state
-    │   ├── App.tsx           # Dashboard shell
-    │   └── main.tsx          # React mounter
-    ├── package.json
-    └── tailwind.config.js
-```
-
----
-
-## ⚙️ Running Locally
-
-### Prerequisites
-* [Node.js](https://nodejs.org/) v20+ installed
-* OR [Docker Desktop](https://www.docker.com/)
-
-### Method 1: Local Terminal (Recommended for quick testing)
-
-1. **Install and Start Backend**:
-   ```bash
-   cd backend
-   npm install
-   npm run dev
-   ```
-   *Note: Ensure the PORT is configured to 5000 in your terminal.*
-
-2. **Install and Start Frontend**:
-   Open a separate terminal window:
-   ```bash
-   cd frontend
-   npm install
-   npm run dev
-   ```
-   Vite will host the frontend on `http://localhost:3000`.
-
-### Method 2: Docker Compose
-Build and spin up the containers in one command:
 ```bash
-docker-compose up --build
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
-Open `http://localhost:3000` in your web browser.
 
----
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## ♿ Accessibility & Privacy Features
-* **Multilingual UI**: Instantly translates the fan app between English, Hindi, and Tamil.
-* **Text-To-Speech (TTS)**: Synthesizes spoken voice alerts on the phone during critical alarms.
-* **High Contrast mode**: Adapts text for visual accessibility.
-* **Privacy-First heatmaps**: Visualizes aggregated density statistics without collecting face biometric scans.
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
